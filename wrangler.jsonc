@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cf-onedrive-index",
+  "main": "src/index.tsx",
+  "compatibility_date": "2025-02-24",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cf-onedrive-db",
+      "database_id": "cf-onedrive-db-id",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "CLIENT_ID": "",
+    "REDIRECT_URI": "",
+    "BASE_DIRECTORY": "/Public",
+    "SITE_TITLE": "CF OneDrive Index"
+  }
+}
